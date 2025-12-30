@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Search, MapPin, Wind, Droplets, Zap, Sunrise, Sunset, Thermometer } from 'lucide-react';
 
-const API_KEY = "63ae9530ba4f0b2fc7fbe5c0a43c816c"; 
+const API_KEY = process.env.REACT_APP_API_KEY || "63ae9530ba4f0b2fc7fbe5c0a43c816c"; 
 const BASE_URL = "https://api.openweathermap.org/data/2.5";
 
 function App() {
